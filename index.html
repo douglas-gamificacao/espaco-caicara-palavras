@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Espaço Caiçara — Escolha sua palavra</title>
+<link rel="stylesheet" href="estilo.css">
+<body>
+<header class="site-header">
+  <div class="wrap top">
+    <a class="brand" href="#inicio">Espaço Caiçara <span>20ª edição</span></a>
+    <button id="admin" type="button">Área administrativa</button>
+  </div>
+</header>
+<main id="inicio" class="wrap">
+  <section class="hero" aria-labelledby="pageTitle">
+    <img class="event-art" src="espaco-caicara.png" width="312" height="403" alt="Arte do Espaço Caiçara com pescadores na canoa. Tema Escola e Comunidade">
+    <div class="intro">
+      <p class="local">Barra do Ribeira · Iguape</p>
+      <h1 id="pageTitle">Espaço Caiçara</h1>
+      <p class="hero-price"><strong>Escolha sua palavra</strong></p>
+      
+      <div class="actions"><a class="primary" href="#opcoes">Ver as 100 palavras</a></div>
+    </div>
+    
+  </section>
+  
+  <section id="opcoes" aria-labelledby="wordsTitle" class="words">
+    <div class="top"><h2 id="wordsTitle">Escolha sua palavra</h2></div>
+    <p id="counts" aria-live="polite"></p>
+    <p id="status" role="status">Carregando as escolhas…</p>
+    <div id="numbers" class="grid"></div>
+  </section>
+  
+</main>
+<dialog id="login"><form id="loginForm">
+  <h2>Área administrativa</h2>
+  <label>Senha<input name="password" type="password" required autocomplete="current-password"></label>
+  <button>Entrar</button> <button type="button" data-close>Fechar</button><p class="error" role="alert"></p>
+</form></dialog>
+<dialog id="ticket"><form id="ticketForm">
+  <h2 id="ticketTitle"></h2>
+  <label>Nome para exibição pública<input name="name" required maxlength="80"></label>
+  <label>WhatsApp opcional, visível só na administração<input name="phone" type="tel" maxlength="24"></label>
+  <label>Observação, visível só na administração<textarea name="note" maxlength="500" rows="3"></textarea></label>
+  <button value="save">Salvar</button> 
+  <button value="cancel" formnovalidate>Liberar palavra</button> <button type="button" data-close>Fechar</button>
+  <p class="error" role="alert"></p>
+</form></dialog>
+<dialog id="details"><h2 id="detailsTitle"></h2><p id="detailsText" class="details-state"></p><button data-close>Fechar</button></dialog>
+<script src="palavras.js"></script><script src="app.js?v=rtdb-3"></script>
+</body>
+</html>
+
